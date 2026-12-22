@@ -11,6 +11,7 @@
   </a>
   <br>
   <a href="https://github.com/antonkomarev/github-profile-views-counter"><img alt="Profile Views Counter" src="https://komarev.com/ghpvc/?username=ast3risk-ops&color=blueviolet" /></a>
+  <a href="https://asterisk.lol/blog"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fasterisk.lol%2Findex.xml&query=(%2F%2Fitem%2Ftitle%5Bstring(.)%20!%3D%20''%5D)%5B1%5D&style=flat&label=Latest%20Blog%20Post&color=%238b5cf6&cacheSeconds=3600" /></a>
 <hr>
 </div>
 
